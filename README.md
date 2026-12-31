@@ -4,7 +4,7 @@ Projeto de classificação desbalanceada em Python (desenvolvido para Google Col
 
 ## Visão Geral do Dataset
 
-- **Fonte:** `https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv
+- **Fonte:** 'https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv'
 - **Dimensões:** `284.807` linhas e `31` colunas (`Time`, `V1`–`V28`, `Amount` e alvo `Class`)
 - **Valores nulos:** `0`
 - **Distribuição de classes:**
